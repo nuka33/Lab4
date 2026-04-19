@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Support Center Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-left"></div>
+      <div class="ambient ambient-right"></div>
+
+      <main class="booking-app">
+        <aside class="sidebar-card">
+          <div class="brand-block">
+            <p class="eyebrow">Student Success Hub</p>
+            <h1>Book support that fits your schedule.</h1>
+            <p class="sidebar-copy">
+              Reserve a one-on-one session with the university support center in
+              four simple steps.
+            </p>
+          </div>
+
+          <div class="sidebar-highlight">
+            <div class="highlight-icon">+</div>
+            <div>
+              <strong>Appointments tailored to your service</strong>
+              <p>
+                Availability updates based on the type of support you choose,
+                so students see the most relevant sessions first.
+              </p>
+            </div>
+          </div>
+
+          <div class="sidebar-metrics">
+            <div class="metric-card">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Support services</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">Live</span>
+              <span class="metric-label">Availability sync</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">30m</span>
+              <span class="metric-label">Avg session</span>
+            </div>
+          </div>
+
+          <ol class="progress-list">
+            <li class="progress-step is-active" data-step="1">
+              <span class="step-index">1</span>
+              <div>
+                <h2>Choose service</h2>
+                <p>Pick the kind of support you need today.</p>
+              </div>
+            </li>
+            <li class="progress-step" data-step="2">
+              <span class="step-index">2</span>
+              <div>
+                <h2>Select time</h2>
+                <p>Choose a date and the appointment slot.</p>
+              </div>
+            </li>
+            <li class="progress-step" data-step="3">
+              <span class="step-index">3</span>
+              <div>
+                <h2>Your details</h2>
+                <p>Tell us who's coming and how to reach you.</p>
+              </div>
+            </li>
+            <li class="progress-step" data-step="4">
+              <span class="step-index">4</span>
+              <div>
+                <h2>Review</h2>
+                <p>Confirm everything before booking.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="support-note">
+            <strong>Need accessibility support?</strong>
+            <p>
+              Add notes in step three and the center team will prepare for your
+              visit.
+            </p>
+          </div>
+        </aside>
+
+        <section class="content-card">
+          <div class="content-banner">
+            <div class="banner-copy">
+              <span class="banner-kicker">University Support Center</span>
+              <strong>Student appointment booking workspace</strong>
+            </div>
+            <div class="banner-pills">
+              <span class="banner-pill">Desktop-ready prototype</span>
+              <span class="banner-pill">Student-friendly flow</span>
+            </div>
+          </div>
+
+          <header class="content-header">
+            <div>
+              <p class="eyebrow">Appointment booking</p>
+              <h2 id="step-title">Choose a support service</h2>
+              <p class="content-subtitle" id="content-subtitle">
+                Select the kind of support you want so we can match you with the
+                right appointment experience.
+              </p>
+            </div>
+            <div class="step-pill">
+              Step <span id="current-step-label">1</span> of 4
+            </div>
+          </header>
+
+          <form id="booking-form">
+            <section class="step-panel is-visible" data-panel="1">
+              <div class="panel-intro">
+                <h3>What would you like help with?</h3>
+                <p>
+                  Select one service to personalize your appointment options.
+                </p>
+              </div>
+
+              <div class="panel-callout">
+                <div class="section-badge">Recommended</div>
+                <p>
+                  Students typically start with academic advising for degree
+                  progress, registration questions, and academic planning support.
+                </p>
+              </div>
+
+              <div class="service-grid">
+                <label class="service-card">
+                  <input
+                    type="radio"
+                    name="service"
+                    value="Academic Advising"
+                    checked
+                  />
+                  <span class="service-icon">A</span>
+                  <div class="service-meta">
+                    <span class="service-tag">Most booked</span>
+                    <span class="service-length">30 min</span>
+                  </div>
+                  <strong>Academic Advising</strong>
+                  <p>Course planning, degree progress, and registration help.</p>
+                </label>
+
+                <label class="service-card">
+                  <input
+                    type="radio"
+                    name="service"
+                    value="Tutoring Support"
+                  />
+                  <span class="service-icon">T</span>
+                  <div class="service-meta">
+                    <span class="service-tag">Peer support</span>
+                    <span class="service-length">30 min</span>
+                  </div>
+                  <strong>Tutoring Support</strong>
+                  <p>Get help in key subjects with peer and staff tutors.</p>
+                </label>
+
+                <label class="service-card">
+                  <input
+                    type="radio"
+                    name="service"
+                    value="Career Coaching"
+                  />
+                  <span class="service-icon">C</span>
+                  <div class="service-meta">
+                    <span class="service-tag">Career prep</span>
+                    <span class="service-length">30 min</span>
+                  </div>
+                  <strong>Career Coaching</strong>
+                  <p>Resume reviews, internship prep, and career planning.</p>
+                </label>
+
+                <label class="service-card">
+                  <input
+                    type="radio"
+                    name="service"
+                    value="Wellness Check-In"
+                  />
+                  <span class="service-icon">W</span>
+                  <div class="service-meta">
+                    <span class="service-tag">Private support</span>
+                    <span class="service-length">30 min</span>
+                  </div>
+                  <strong>Wellness Check-In</strong>
+                  <p>Meet with student support staff about campus wellbeing.</p>
+                </label>
+              </div>
+            </section>
+
+            <section class="step-panel" data-panel="2">
+              <div class="panel-intro">
+                <h3>Pick a date and time</h3>
+                <p>
+                  Choose an available appointment window that works with your
+                  class schedule.
+                </p>
+              </div>
+
+              <div class="schedule-layout">
+                <div class="date-card">
+                  <div class="section-badge">Calendar</div>
+                  <label for="appointment-date">Appointment date</label>
+                  <input
+                    id="appointment-date"
+                    name="appointmentDate"
+                    type="date"
+                  />
+                  <p class="field-hint">
+                    Weekday appointments are available from 9:00 AM to 4:30 PM.
+                  </p>
+                  <p class="status-text" id="date-status">
+                    Choose a date to view available appointments.
+                  </p>
+
+                  <div class="mini-info-grid">
+                    <div class="mini-info-card">
+                      <span class="mini-label">Format</span>
+                      <strong>In person</strong>
+                    </div>
+                    <div class="mini-info-card">
+                      <span class="mini-label">Location</span>
+                      <strong>Main campus</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="slot-card">
+                  <div class="slot-header">
+                    <div>
+                      <div class="section-badge">Availability</div>
+                      <h4>Available time slots</h4>
+                    </div>
+                    <span id="slot-subtitle">30 minute sessions</span>
+                  </div>
+                  <div class="slots-loading" id="slots-loading" aria-live="polite">
+                    Fetching appointment times...
+                  </div>
+                  <div class="time-slot-grid" id="time-slot-grid">
+                  </div>
+                  <p class="status-text" id="slot-status">
+                    Select a service to load current availability.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section class="step-panel" data-panel="3">
+              <div class="panel-intro">
+                <h3>Tell us a bit about you</h3>
+                <p>
+                  These details help the support center prepare for your visit.
+                </p>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-section-heading field-wide">
+                  <div class="section-badge">Student profile</div>
+                  <p>We use these details to personalize reminders and staff preparation.</p>
+                </div>
+                <label class="field">
+                  <span>Full name</span>
+                  <input
+                    type="text"
+                    name="fullName"
+                    placeholder="Jordan Lee"
+                    minlength="2"
+                    required
+                  />
+                  <p class="field-error" id="fullName-error"></p>
+                </label>
+
+                <label class="field">
+                  <span>Student ID</span>
+                  <input
+                    type="text"
+                    name="studentId"
+                    placeholder="S12345678"
+                    pattern="[Ss]?[0-9]{8}"
+                    required
+                  />
+                  <p class="field-error" id="studentId-error"></p>
+                </label>
+
+                <label class="field">
+                  <span>University email</span>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="jlee@university.edu"
+                    required
+                  />
+                  <p class="field-error" id="email-error"></p>
+                </label>
+
+                <label class="field">
+                  <span>Phone number</span>
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="(555) 123-4567"
+                  />
+                </label>
+
+                <label class="field field-wide">
+                  <span>Notes for the support team</span>
+                  <textarea
+                    name="notes"
+                    rows="4"
+                    placeholder="Share your goals for the appointment or any accessibility needs."
+                  ></textarea>
+                </label>
+              </div>
+            </section>
+
+            <section class="step-panel" data-panel="4">
+              <div class="panel-intro">
+                <h3>Review your appointment</h3>
+                <p>
+                  Double-check the details below before you submit your booking.
+                </p>
+              </div>
+
+              <div class="review-layout">
+                <div class="summary-card">
+                  <div class="summary-topper">
+                    <div>
+                      <div class="section-badge">Review</div>
+                      <h4>Appointment summary</h4>
+                    </div>
+                    <span class="summary-chip">Ready to confirm</span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Service</span>
+                    <strong id="summary-service">Academic Advising</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Date</span>
+                    <strong id="summary-date">Select a date</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Time</span>
+                    <strong id="summary-time">9:00 AM</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Student</span>
+                    <strong id="summary-name">Add your information</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Contact</span>
+                    <strong id="summary-contact">Email and phone will appear here</strong>
+                  </div>
+                  <div class="summary-row summary-notes">
+                    <span>Notes</span>
+                    <strong id="summary-notes">No additional notes provided.</strong>
+                  </div>
+                </div>
+
+                <div class="review-sidecard">
+                  <div class="section-badge">Before you confirm</div>
+                  <h4>What happens next?</h4>
+                  <ul class="review-checklist">
+                    <li>You will receive a confirmation email within a few minutes.</li>
+                    <li>The support center can review your notes before the session.</li>
+                    <li>You can return later to reschedule if plans change.</li>
+                  </ul>
+
+                  <div class="review-preview">
+                    <span class="preview-label">Student experience preview</span>
+                    <strong>Confirmation email + calendar invitation</strong>
+                    <p>
+                      Your summary, booking reference, and next steps will be sent
+                      immediately after confirmation.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="success-panel" id="success-panel" hidden>
+              <div class="success-card">
+                <div class="success-hero">
+                  <div class="success-icon">OK</div>
+                  <div>
+                    <p class="eyebrow">Booking confirmed</p>
+                    <h3>Your appointment has been reserved.</h3>
+                    <p class="success-copy">
+                      A confirmation email is on its way with details for your
+                      support center appointment.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="success-grid">
+                  <div class="success-summary">
+                    <div class="section-badge">Confirmation</div>
+                    <div class="summary-row">
+                      <span>Reference</span>
+                      <strong id="success-reference">SSC-20491</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Service</span>
+                      <strong id="success-service">Academic Advising</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Date</span>
+                      <strong id="success-date">Select a date</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Time</span>
+                      <strong id="success-time">9:00 AM</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Student</span>
+                      <strong id="success-student">Jordan Lee</strong>
+                    </div>
+                  </div>
+
+                  <div class="success-next">
+                    <div class="section-badge">What happens next</div>
+                    <h4>Everything you need is lined up.</h4>
+                    <ul class="review-checklist">
+                      <li>Check your university email for the calendar invite and location details.</li>
+                      <li>Use the booking reference if you need to reschedule or follow up.</li>
+                      <li>Bring any questions, course plans, or notes related to your appointment.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="success-actions">
+                  <button type="button" class="ghost-button" id="book-another-button">
+                    Book another appointment
+                  </button>
+                  <button type="button" class="ghost-button" id="download-summary-button">
+                    Download summary
+                  </button>
+                  <button type="button" class="primary-button" id="return-dashboard-button">
+                    Return to dashboard
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <footer class="action-bar">
+              <p class="step-error" id="step-error" aria-live="polite"></p>
+              <button type="button" class="ghost-button" id="back-button">
+                Back
+              </button>
+              <button type="button" class="primary-button" id="next-button">
+                Continue
+              </button>
+            </footer>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
